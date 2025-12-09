@@ -1,0 +1,26 @@
+{
+  "apiVersion": 2,
+  "name": "dmg/read-more-example",
+  "title": "DMG Read More Example",
+  "category": "widgets",
+  "icon": "admin-links",
+  "description": "Read More Example link to a selected post.",
+  "attributes": {
+	"postId": {
+	  "type": "number",
+	  "default": 0
+	},
+	"postTitle": {
+	  "type": "string",
+	  "default": ""
+	},
+	"postUrl": {
+	  "type": "string",
+	  "default": ""
+	}
+  },
+  "supports": {
+	"html": false
+  },
+  "editorScript": "dmg-read-more-block"
+}
