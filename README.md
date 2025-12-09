@@ -109,6 +109,14 @@ dmg-read-more/
 3. The block will appear as "DMG Read More" in the block inserter.
 4. If WP-CLI is available, run:
 
+## Future Enhancements
+ Simple
+1. Custom post type support
+2. Accessibility additions and/or attributes
+ More Enhanced
+3. Convert block into dynamic block using render_callback 
+4. Use CLI to check for invalid block content
+
 
 
 
